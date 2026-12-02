@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0d12">
-  <meta name="description" content="FeedPhantom — security engineering, threat intelligence, and practical security tooling.">
-  <title>FeedPhantom — Security Engineering</title>
+  <meta name="description" content="FeedPhantom builds open-source cybersecurity tools for OSINT, threat intelligence, detection engineering, and investigations.">
+  <title>FeedPhantom — Open-Source Security Tools</title>
   <style>
     :root {
       color-scheme: dark;
@@ -54,7 +54,7 @@
     .section-head { display: flex; align-items: baseline; gap: .8rem; margin-bottom: 1.25rem; }
     .section-head h2 { margin: 0; font-size: 1.15rem; letter-spacing: -.02em; }
     .section-head span { color: var(--muted); font: .78rem var(--mono); }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     .card { display: flex; flex-direction: column; min-height: 205px; padding: 1.4rem; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(145deg, rgba(16,22,30,.96), rgba(12,17,24,.9)); text-decoration: none; transition: border-color .18s ease, transform .18s ease; }
     .card:hover { border-color: rgba(112, 240, 192, .65); transform: translateY(-3px); }
     .card-top { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
@@ -67,6 +67,7 @@
     footer { padding: 1.5rem 0 2rem; border-top: 1px solid rgba(154, 171, 186, .16); color: var(--muted); font: .78rem var(--mono); }
     footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
     footer a { color: var(--accent); text-decoration: none; }
+    @media (max-width: 960px) { .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 620px) {
       .wrap { width: min(100% - 1.5rem, 960px); }
       .nav-links { gap: .8rem; }
@@ -93,23 +94,43 @@
   </header>
 
   <main class="wrap" id="top">
-    <p class="eyebrow">Security engineering · Threat intelligence</p>
-    <h1>Build tools.<br>Find signal.<br><span>Make systems safer.</span></h1>
-    <p class="intro">I work across security engineering and threat intelligence, turning security problems into practical tooling, useful automations, and actionable signals.</p>
-    <div class="prompt" aria-label="Terminal prompt"><b>feedphantom@ops</b><span>:</span><span>~</span><span>$</span><span>whoami</span></div>
+    <p class="eyebrow">Open-source cybersecurity tools · Threat intelligence</p>
+    <h1>Explore threats.<br>Build practical tools.<br><span>Make systems safer.</span></h1>
+    <p class="intro">A collection of practical, local-first tools for exploring threat intelligence, conducting OSINT research, building detections, and managing investigations.</p>
+    <div class="prompt" aria-label="Terminal prompt"><b>feedphantom@huntersuite</b><span>:</span><span>~</span><span>$</span><span>explore the suite</span></div>
 
     <section id="work" aria-labelledby="work-title">
       <div class="section-head"><h2 id="work-title">Selected projects</h2><span>// open source</span></div>
-      <div class="grid">
+      <div class="grid projects-grid">
+        <a class="card" href="https://github.com/feedphantom/HunterSuite">
+          <div class="card-top"><h3>HunterSuite</h3><span class="arrow" aria-hidden="true">↗</span></div>
+          <p>A local-first hub connecting the Hunter tools, with shared search, investigation handoffs, and case workflows.</p>
+          <span class="tag">Python · Streamlit · Security suite</span>
+        </a>
         <a class="card" href="https://github.com/feedphantom/APTHunter">
           <div class="card-top"><h3>APTHunter</h3><span class="arrow" aria-hidden="true">↗</span></div>
-          <p>Explore MITRE ATT&amp;CK Enterprise data through a Python CLI and an interactive Streamlit dashboard.</p>
-          <span class="tag">Python · Threat intelligence</span>
+          <p>Explore MITRE ATT&amp;CK groups, techniques, malware, campaigns, and public threat intelligence.</p>
+          <span class="tag">Python · MITRE ATT&amp;CK</span>
         </a>
         <a class="card" href="https://github.com/feedphantom/InfoHunter">
           <div class="card-top"><h3>InfoHunter</h3><span class="arrow" aria-hidden="true">↗</span></div>
-          <p>OSINT toolkit for username, email, and domain research, with CLI and dashboard workflows.</p>
+          <p>Local-first OSINT research for domains, email addresses, usernames, IP reputation, and public exposure.</p>
           <span class="tag">Python · OSINT</span>
+        </a>
+        <a class="card" href="https://github.com/feedphantom/WatchHunter">
+          <div class="card-top"><h3>WatchHunter</h3><span class="arrow" aria-hidden="true">↗</span></div>
+          <p>Track public cybersecurity advisories, threat intelligence feeds, and indicators from configured sources.</p>
+          <span class="tag">Python · Threat monitoring</span>
+        </a>
+        <a class="card" href="https://github.com/feedphantom/DetectionHunter">
+          <div class="card-top"><h3>DetectionHunter</h3><span class="arrow" aria-hidden="true">↗</span></div>
+          <p>Organize threat intelligence into detection rules, queries, and defensive investigation workflows.</p>
+          <span class="tag">Python · Detection engineering</span>
+        </a>
+        <a class="card" href="https://github.com/feedphantom/CaseHunter">
+          <div class="card-top"><h3>CaseHunter</h3><span class="arrow" aria-hidden="true">↗</span></div>
+          <p>Manage investigation cases, evidence, timelines, and links to related threat intelligence.</p>
+          <span class="tag">Python · Case management</span>
         </a>
       </div>
     </section>
